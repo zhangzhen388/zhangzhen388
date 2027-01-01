@@ -1,7 +1,7 @@
 # 安装过的项目与软件环境（Installed Projects & Tools）
 
-> 最后更新：2026-12-28
-> 数据来源：本机 Windows 已安装程序注册表与安装目录创建时间。标注「约」的日期为安装目录创建时间，仅作近似参考；系统运行库（VC++ Redistributable、Windows 更新、驱动等）不逐一列出。
+> 最后更新：2027-01-01
+> 数据来源：本机 Windows 已安装程序注册表与安装目录创建时间，以及 2026-12 下旬至 2027-01 的对话与本机整合资料。标注「约」的日期为安装目录创建时间，仅作近似参考；系统运行库（VC++ Redistributable、Windows 更新、驱动等）不逐一列出。
 
 本机共检测到 **67 项**已安装程序，下面按用途筛选出与职业、学习和日常使用相关的条目，并记录时间与作用。
 
@@ -69,6 +69,24 @@
 | 2026-12-26 | GitHub 连接器 | 连接 GitHub 账号，用于读取与维护本档案仓库 |
 | 2026-12-26 | agent-reach 技能 | 只读读取平台公开内容（搜索、帖子、字幕、行情等） |
 
+## 七、近期安装与自建的项目（2026-12 ~ 2027-01）
+
+来自最近对话与本机整合资料，按时间记录；含自研 / 自建项目与本地技能，不仅限于系统注册表。
+
+| 时间 | 项目 | 作用 | 状态 / 位置 |
+| --- | --- | --- | --- |
+| 2026-12-26 | GitHub 个人档案仓库 `zhangzhen388/zhangzhen388` | 公开个人简介、写作风格与软件环境记录 | 已上线，持续维护 |
+| 2026-12-26 | Sequoia-X 选股看板（桌面端 / Android APK + 手机同步服务） | A 股自选股与看板展示、手机同步 | 本机 `C:\Users\Administrator\Sequoia-X\` |
+| 2026-12-26 ~ 12-27 | FUXA（`start-fuxa.bat`、`open-bigscreen.bat`） | Web SCADA / HMI 组态，画泵房工艺流程图与大屏展示 | `C:\FUXA\` |
+| 2026-12-26 ~ 12-27 | Node-RED + Mosquitto | 自动化控制流与 MQTT 消息代理；配合 FUXA 做 Modbus TCP 采集、量程换算与滞回控制实验 | 本机 |
+| 2026-12-26 | Wateret_PumpRoom_Dashboard.html | 泵房监控看板页面 | 桌面 |
+| 2026-12-28 | 每日股票分析（DSA）与 InStock 每日数据作业 | A 股选股分析与每日数据抓取脚本 / 快捷入口 | 本机 |
+| 2026-12-28 | 《上位机数据采集系统总体方案 V1.0》 | C# .NET 8 + WinForm/WPF + SQL Server，PLC 以太网只读采集（≤100 点、1 秒级，支持 S7 / MC / Modbus TCP） | 方案设计阶段，待现场参数确认 |
+| 2026-12-30 | a-stock-data V3.11.3 | A 股全栈取数工具包，16 层架构、106 个能力端点、37 个数据源（https://github.com/simonlin1212/a-stock-data） | 本机 `C:\Users\Administrator\a-stock-data\` |
+| 2026-12-30 | WorkBuddy 双账户内容整合 | 归类旧账户 210 条会话、80 项产物，生成整合总览、会话目录、产物索引与迁移步骤 | 本机 `E:\workbuddy\从旧账户整合\` |
+| 2027-01-01 | 工控老A免费课程观看顺序整理 | 系统学习路线：电工基础、SCL / ST、MCGS 昆仑通态、组态王等 | 技术文档 |
+| 2026-12 | WorkBuddy 自定义技能（整机共用） | `a-stock-data`、`agent-reach`、`hslcommunication`、`plc-comm-commissioning`、`plc-modbus-lite`、`plc-skill`、`s7-200-smart-plc` | `~/.workbuddy/skills/` |
+
 ## 时间线速览
 
 - **2024-01**：集中安装西门子 STEP 7-Micro/WIN SMART、MCGS 组态、Modbus Poll、VMware、SQL Server / OPC 组件——构成二次供水调试的核心工具链。
@@ -76,7 +94,9 @@
 - **2024-03**：安装繁易 FlexManager（FBox 平台客户端）。
 - **2024-06**：安装 WinCC flexible SMART V4 SP1、MQTTX、SQL Server Express LocalDB。
 - **2025-07**：补装三菱 GX Works2 / 运动控制设置、威纶通 EBpro、老款 S7-200 编程与 TD 组态工具。
-- **2026-12**：安装 WorkBuddy、DeepSeek Harness、Edge 更新，并连接 GitHub，开始整理个人档案。
+- **2026-12 上旬**：安装 WorkBuddy、DeepSeek Harness、Edge 更新，并连接 GitHub，开始整理个人档案。
+- **2026-12 下旬**：安装 FUXA、Node-RED、Mosquitto，搭建 Sequoia-X / DSA / InStock / a-stock-data 等工具，编写上位机数据采集总体方案，并完成双账户内容整合。
+- **2027-01**：整理工控老A免费课程观看顺序，进入系统补强阶段。
 
 ## 说明
 
